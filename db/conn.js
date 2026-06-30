@@ -7,7 +7,7 @@ let db
 
 async function connectToDatabase() {
     await client.connect()
-    db = client.db("mydatabase")
+    db = client.db("MongoDB")
 
     console.log("Connected to MongoDB")
 }
