@@ -1,0 +1,16 @@
+<h1>Criar Produto</h1>
+<form action="/create" method="POST">
+    <div class="mb-3">
+        <label class="form-label" for="name">Nome:</label>
+        <input class="form-control" type="text" id="name" name="name" placeholder="Digite o nome" required>
+    </div>
+    <div class="mb-3">
+        <label class="form-label" for="price">Preço:</label>
+        <input class="form-control" type="number" id="price" name="price" step="0.01" placeholder="Digite o preço" required>
+    </div>
+    <div class="mb-3">
+        <label class="form-label" for="description">Descrição:</label>
+        <textarea class="form-control" id="description" name="description" placeholder="Digite a descrição"></textarea>
+    </div>
+    <button class="btn btn-primary mb-3" type="submit">Criar Produto</button>
+</form>

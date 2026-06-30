@@ -1,0 +1,28 @@
+<H1>Lista de produtos</H1>
+<table class="table table-striped">
+  <thead>
+    <tr>
+        <th scope="col">#</th>
+        <th scope="col">Nome</th>
+        <th scope="col">Descrição</th>
+        <th scope="col">Preço</th>
+        <th scope="col">Ações</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{#each products}}
+    <tr>
+      <th scope="row">1</th>
+      <td>{{name}}</td>
+      <td>{{description}}</td>
+      <td>R${{price}}</td>
+      <td>
+        <a class="btn btn-primary mb-3" href="/edit/{{this._id}}">Editar</a>
+        <form action="/remove/{{this._id}}" method="POST" >
+          <button type="submit" class="btn btn-danger">Excluir</button>
+        </form>
+      </td>
+    </tr>
+    {{/each}}
+  </tbody>
+</table>
